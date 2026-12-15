@@ -43,3 +43,5 @@ footer p{margin:0 0 8px}
 .btn.full{display:block;width:100%;margin:10px 0;text-align:center;font-family:inherit}
 .qr{display:block;margin:12px auto}
 .center{text-align:center;margin-top:16px}
+.foto{display:block;width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);margin:0 auto 6px}
+.foto.hero-foto{width:104px;height:104px;margin:28px 0 0}

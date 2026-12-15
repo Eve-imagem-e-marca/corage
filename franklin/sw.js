@@ -1,5 +1,5 @@
-var CACHE = "franklin-v2";
-var FILES = ["./", "index.html", "privacidade.html", "cartao.html", "card.js", "franklin-carneiro.vcf", "qr-whatsapp.png", "style.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
+var CACHE = "franklin-v3";
+var FILES = ["./", "index.html", "privacidade.html", "cartao.html", "card.js", "franklin-carneiro.vcf", "qr-whatsapp.png", "foto-franklin.jpg", "style.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }));
